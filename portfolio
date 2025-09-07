@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CONDOR CREAWEB — Portfolio de Faniry</title>
+  <meta name="description" content="Faniry — Fondateur de CONDOR CREAWEB. Création de sites vitrines, e‑commerce et portfolios modernes et performants." />
+  <meta name="author" content="Faniry — CONDOR CREAWEB" />
+  <style>
+    :root{
+      --bg:#0f1220; --card:#15192c; --muted:#8b92b0; --text:#e9ecf5; --acc:#6aa5ff; --acc2:#7df5ca;
+      --shadow: 0 10px 25px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{width:min(1100px,92%);margin-inline:auto}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#0b1020;padding:.9rem 1.1rem;border-radius:14px;font-weight:700;box-shadow:var(--shadow);transition:transform .2s ease,opacity .2s ease}
+    .btn:hover{transform:translateY(-2px);opacity:.95}
+    header{position:sticky;top:0;backdrop-filter:blur(8px);background:linear-gradient(180deg,rgba(15,18,32,.9),rgba(15,18,32,.6) 60%,transparent);z-index:8;border-bottom:1px solid rgba(255,255,255,.06)}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 0}
+    nav .brand{display:flex;align-items:center;gap:.6rem;font-weight:800}
+    .logo{width:32px;height:32px;border-radius:10px;background:conic-gradient(from 140deg,var(--acc),var(--acc2));display:grid;place-items:center;color:#0b1020;font-weight:900}
+    .links{display:flex;gap:1rem}
+    .links a{padding:.5rem .75rem;border-radius:10px;color:var(--muted)}
+    .links a:hover{background:rgba(255,255,255,.06);color:var(--text)}
+
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.5rem 0 3rem}
+    .title{font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.05;margin:0 0 1rem;font-weight:900}
+    .subtitle{color:var(--muted);max-width:55ch;font-size:1.05rem}
+    .hero-card{background:radial-gradient(1200px 400px at 20% -20%, rgba(122,213,255,.10), transparent), var(--card);padding:1.25rem;border:1px solid rgba(255,255,255,.06);border-radius:22px;box-shadow:var(--shadow)}
+    .badges{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
+    .badge{background:rgba(255,255,255,.06);color:var(--text);padding:.45rem .65rem;border-radius:.7rem;font-size:.85rem}
+
+    section{padding:3.5rem 0;border-top:1px solid rgba(255,255,255,.06)}
+    h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 1.2rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:18px;padding:1rem;box-shadow:var(--shadow)}
+    .card h3{margin:.6rem 0}
+    .muted{color:var(--muted)}
+
+    .projects .thumb{aspect-ratio:16/10;border-radius:12px;background:linear-gradient(135deg,rgba(106,165,255,.25),rgba(125,245,202,.25));display:grid;place-items:center;font-weight:800;color:#0b1020}
+
+    .services .card ul{padding-left:1.15rem;margin:.4rem 0}
+    .services .card li{margin:.25rem 0}
+
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+
+    .cta{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:linear-gradient(135deg,rgba(106,165,255,.16),rgba(125,245,202,.14));border:1px solid rgba(255,255,255,.08);padding:1.2rem 1.2rem;border-radius:20px}
+
+    footer{padding:2rem 0;color:var(--muted);text-align:center}
+
+    @media (max-width: 960px){
+      .hero{grid-template-columns:1fr;gap:1.5rem;padding:3rem 0 1rem}
+      .grid{grid-template-columns:1fr 1fr}
+      .about{grid-template-columns:1fr}
+      .cta{flex-direction:column;align-items:flex-start}
+    }
+    @media (max-width: 620px){
+      .grid{grid-template-columns:1fr}
+      .links{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#top" aria-label="CONDOR CREAWEB">
+          <span class="logo">C</span>
+          <span>CONDOR CREAWEB</span>
+        </a>
+        <div class="links" role="navigation" aria-label="Navigation principale">
+          <a href="#projets">Projets</a>
+          <a href="#services">Services</a>
+          <a href="#a-propos">À propos</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title" class="title">Nous transformons vos idées en sites web <span style="background:linear-gradient(135deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent">modernes & performants</span>.</h1>
+        <p class="subtitle">Je suis <strong>Faniry</strong>, fondateur de <strong>CONDOR CREAWEB</strong>. Nous concevons des sites vitrines, e‑commerce et portfolios qui allient design, vitesse et résultats mesurables.</p>
+        <div class="badges" aria-label="Compétences clés">
+          <span class="badge">HTML/CSS/JS</span>
+          <span class="badge">WordPress</span>
+          <span class="badge">Shopify</span>
+          <span class="badge">SEO technique</span>
+          <span class="badge">Performance</span>
+        </div>
+        <a class="btn" href="#contact">Demander un devis</a>
+      </div>
+      <aside class="hero-card" aria-label="Faits saillants">
+        <ul class="muted" style="margin:0;padding-left:1.1rem;line-height:1.8">
+          <li>⚡ Livraison rapide et soignée</li>
+          <li>📱 Design responsive (mobile‑first)</li>
+          <li>🛒 E‑commerce prêt à vendre</li>
+          <li>🔒 Bonnes pratiques de sécurité</li>
+          <li>📈 Sites optimisés pour le SEO</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="projets" class="projects" aria-labelledby="projets-title">
+      <h2 id="projets-title">Projets récents</h2>
+      <p class="muted">Exemples de réalisations (démonstrations). Remplace ces projets par les tiens et ajoute des liens.</p>
+      <div class="grid" role="list">
+        <article class="card" role="listitem">
+          <div class="thumb">Hôtel Sainte‑Marie</div>
+          <h3>Site vitrine d'hôtel</h3>
+          <p class="muted">Réservation, galerie, section avis, Google Maps intégrée.</p>
+          <p><a href="#" aria-label="Voir la démo Hôtel">Voir la démo →</a></p>
+        </article>
+        <article class="card" role="listitem">
+          <div class="thumb">Boutique Mode</div>
+          <h3>E‑commerce vêtements</h3>
+          <p class="muted">Catalogue, panier, paiement, fiches produits optimisées.</p>
+          <p><a href="#" aria-label="Voir la démo E‑commerce">Voir la démo →</a></p>
+        </article>
+        <article class="card" role="listitem">
+          <div class="thumb">Portfolio Artiste</div>
+          <h3>Portfolio créatif</h3>
+          <p class="muted">Mise en valeur du travail, pages projets, formulaire de contact.</p>
+          <p><a href="#" aria-label="Voir la démo Portfolio">Voir la démo →</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="services" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Site vitrine pro</h3>
+          <p class="muted">Présentez clairement votre activité et gagnez en crédibilité.</p>
+          <ul>
+            <li>Design sur mesure</li>
+            <li>Responsive (mobile, tablette, desktop)</li>
+            <li>Optimisation vitesse & SEO</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>E‑commerce</h3>
+          <p class="muted">Lancez votre boutique en ligne prête à vendre.</p>
+          <ul>
+            <li>Catalogue & fiches produits</li>
+            <li>Paiements (selon pays)</li>
+            <li>Suivi des commandes</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Maintenance & optimisation</h3>
+          <p class="muted">Gardez un site rapide, sécurisé et toujours à jour.</p>
+          <ul>
+            <li>Mises à jour & sauvegardes</li>
+            <li>Audit SEO & performance</li>
+            <li>Corrections rapides</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="a-propos" class="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">À propos</h2>
+        <p>Je suis <strong>Faniry</strong>, développeur web et fondateur de <strong>CONDOR CREAWEB</strong>. Mon approche : simplicité, performance et résultats concrets. J'accompagne entrepreneurs et petites entreprises pour créer des sites qui convertissent et qui sont faciles à maintenir.</p>
+        <p class="muted">Stack : HTML, CSS, JavaScript, WordPress, Shopify, SEO technique, optimisation Core Web Vitals.</p>
+      </div>
+      <div class="card">
+        <h3>Pourquoi travailler avec nous ?</h3>
+        <ul class="muted" style="line-height:1.9; padding-left:1.1rem; margin: .5rem 0">
+          <li>Process clair : briefing → maquette → développement → mise en ligne</li>
+          <li>Communication rapide (WhatsApp / email)</li>
+          <li>Livrables documentés + tutoriels d'utilisation</li>
+        </ul>
+        <div class="cta">
+          <div>
+            <strong>Prêt à démarrer ?</strong>
+            <p class="muted" style="margin:.25rem 0 0">Parlez‑nous de votre projet et obtenez un devis gratuit.</p>
+          </div>
+          <a class="btn" href="#contact">Me contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="card">
+        <form id="contactForm" onsubmit="return sendEmail(event)" aria-label="Formulaire de contact">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+            <div>
+              <label for="name">Nom</label>
+              <input id="name" name="name" required placeholder="Votre nom" />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" required placeholder="votre@email.com" />
+            </div>
+          </div>
+          <div style="margin-top:1rem">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre projet..."></textarea>
+          </div>
+          <div style="margin-top:1rem;display:flex;gap:.75rem;align-items:center">
+            <button class="btn" type="submit">Envoyer</button>
+            <span class="muted">ou écrivez directement : <a href="mailto:contact@condorcreaweb.com">contact@condorcreaweb.com</a></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> CONDOR CREAWEB — Faniry. Tous droits réservés.
+    </div>
+  </footer>
+
+  <script>
+    // UI inputs styling
+    for(const sel of ["input","textarea","label"]) document.head.appendChild(Object.assign(document.createElement('style'),{textContent:`${sel}{width:100%;padding:.85rem;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:#0c1020;color:var(--text)} label{padding:0;border:0;background:transparent;margin:.25rem 0 .45rem;display:inline-block;color:var(--muted);font-size:.95rem}`}))
+
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear()
+
+    // Smooth anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1);const el=document.getElementById(id);if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});}}))
+
+    // Simple mailto sender
+    function sendEmail(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent('Nouveau projet — Portfolio');
+      const body = encodeURIComponent(`Nom: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+      window.location.href = `mailto:contact@condorcreaweb.com?subject=${subject}&body=${body}`;
+      return false;
+    }
+  </script>
+</body>
+</html>
